@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { LuClock, LuMapPinned } from "react-icons/lu";
-import { FaBuildingCircleCheck, FaGasPump, FaPhone, FaPhoneVolume, FaWhatsapp } from "react-icons/fa6";
+import { FaBuildingCircleCheck, FaGasPump, FaPhoneVolume, FaWhatsapp } from "react-icons/fa6";
 import { IoMailUnread } from "react-icons/io5";
 import { LucideParkingCircle } from 'lucide-react';
 
@@ -11,7 +11,7 @@ const Footer: React.FC = () => (
       {/* Logo & Brand */}
       <div className="md:order-1">
         <h3 className="text-3xl font-black mb-6 flex items-center justify-center md:justify-start gap-3">
-          <div className="w-12 h-12 p-2 bg-gradient-to-br from-[#d3ae4e] via-[#bead5e] to-[#184d37] rounded-2xl flex items-center justify-center shadow-2xl">
+          <div className="w-12 h-12 p-2 bg-linear-to-br from-[#d3ae4e] via-[#bead5e] to-[#184d37] rounded-2xl flex items-center justify-center shadow-2xl">
             <FaBuildingCircleCheck className="w-8 h-8 text-[#0d0d0c]" />
           </div>
           <span className="bg-linear-to-r from-[#d3ae4e] to-[#bead5e] bg-clip-text text-transparent drop-shadow-lg">
@@ -51,7 +51,7 @@ const Footer: React.FC = () => (
           {/* Full Address in Premium Card */}
           <div className="p-6 bg-[#184d37]/20 backdrop-blur-sm rounded-3xl border border-[#d3ae4e]/30 hover:border-[#d3ae4e]/50 transition-all group">
             <p className="text-white/95 flex items-start gap-3 mb-2">
-              <div className="w-10 h-10 p-2 mt-1 bg-linear-to-r from-[#d3ae4e] to-[#bead5e] rounded-xl flex items-center justify-center shadow-xl flex-shrink-0">
+              <div className="w-10 h-10 p-2 mt-1 bg-linear-to-r from-[#d3ae4e] to-[#bead5e] rounded-xl flex items-center justify-center shadow-xl shrink-0">
                 <LuMapPinned className="w-6 h-6 text-[#0d0d0c]" />
               </div>
               <span className="font-medium leading-relaxed">
@@ -65,7 +65,7 @@ const Footer: React.FC = () => (
           
           {/* Email */}
           <p className="flex items-center gap-3 p-4 bg-[#184d37]/20 rounded-2xl hover:bg-[#184d37]/30 transition-all hover:text-[#d3ae4e] cursor-pointer group">
-            <div className="w-10 h-10 p-2 bg-linear-to-r from-[#d3ae4e] to-[#bead5e] rounded-xl flex items-center justify-center shadow-xl flex-shrink-0">
+            <div className="w-10 h-10 p-2 bg-linear-to-r from-[#d3ae4e] to-[#bead5e] rounded-xl flex items-center justify-center shadow-xl shrink-0">
               <IoMailUnread className="w-6 h-6 text-[#0d0d0c]" />
             </div>
             <a href="mailto:info@west60mwangaza.com" className="font-semibold hover:underline">info@west60mwangaza.com</a>
@@ -107,7 +107,7 @@ const Footer: React.FC = () => (
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="Katani Repen Complex - West 60 Mwangaza"
-              className="w-full h-[320px] md:h-[400px] group-hover:scale-[1.02] transition-transform duration-500"
+              className="w-full h-80 md:h-100 group-hover:scale-[1.02] transition-transform duration-500"
             />
           </div>
           

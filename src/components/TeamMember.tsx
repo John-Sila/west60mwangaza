@@ -34,7 +34,7 @@ const TeamMember: React.FC<TeamMemberProps> = ({ name, rank, image, delay = 0 })
       
       {/* Floating gold accent */}
       <motion.div 
-        className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-[#d3ae4e]/40 to-[#bead5e]/40 rounded-2xl blur-xl"
+        className="absolute -top-4 -right-4 w-20 h-20 bg-linear-to-br from-[#d3ae4e]/40 to-[#bead5e]/40 rounded-2xl blur-xl"
         animate={{ 
           y: [0, -8, 0],
           rotate: [0, 8, -8, 0]
@@ -51,7 +51,7 @@ const TeamMember: React.FC<TeamMemberProps> = ({ name, rank, image, delay = 0 })
     <motion.h3 
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
-      className="text-3xl md:text-4xl font-black bg-gradient-to-r from-[#184d37] via-[#0d0d0c] to-[#3a4e1e] bg-clip-text text-transparent mb-4 drop-shadow-xl group-hover:scale-105 transition-all duration-300"
+      className="text-3xl md:text-4xl font-black bg-linear-to-r from-[#184d37] via-[#0d0d0c] to-[#3a4e1e] bg-clip-text text-transparent mb-4 drop-shadow-xl group-hover:scale-105 transition-all duration-300"
     >
       {name}
     </motion.h3>
@@ -61,14 +61,14 @@ const TeamMember: React.FC<TeamMemberProps> = ({ name, rank, image, delay = 0 })
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.2 }}
-      className="text-xl font-bold bg-gradient-to-r from-[#d3ae4e] to-[#bead5e] bg-clip-text text-transparent px-6 py-3 rounded-2xl bg-white/20 backdrop-blur-sm border border-[#d3ae4e]/30 shadow-lg hover:shadow-xl hover:shadow-[#d3ae4e]/40 transition-all duration-300"
+      className="text-xl font-bold bg-linear-to-r from-[#d3ae4e] to-[#bead5e] bg-clip-text text-transparent px-6 py-3 rounded-2xl bg-white/20 backdrop-blur-sm border border-[#d3ae4e]/30 shadow-lg hover:shadow-xl hover:shadow-[#d3ae4e]/40 transition-all duration-300"
     >
       {rank}
     </motion.p>
 
     {/* Subtle status indicator */}
     <motion.div 
-      className="absolute top-6 left-6 w-4 h-4 bg-gradient-to-r from-[#d3ae4e] to-[#bead5e] rounded-full shadow-lg"
+      className="absolute top-6 left-6 w-4 h-4 bg-linear-to-r from-[#d3ae4e] to-[#bead5e] rounded-full shadow-lg"
       initial={{ scale: 0 }}
       whileInView={{ scale: 1 }}
       animate={{ 

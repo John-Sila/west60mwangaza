@@ -10,7 +10,7 @@ import './index.css';
 
 const App: React.FC = () => (
   <Router>
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-blue-50">
+    <div className="min-h-screen bg-linear-to-br from-gray-50 to-blue-50">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

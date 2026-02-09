@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import ConsultancyImage from '../assets/services/consultancy.png';
-import LandSalesImage from '../assets/services/sellingLand.png';
-import ManagementImage from '../assets/services/management.png';
+import ConsultancyImage from '../assets/Services/consultancy.png';
+import LandSalesImage from '../assets/Services/sellingLand.png';
+import ManagementImage from '../assets/Services/management.png';
 
 interface Service {
   icon: string;
